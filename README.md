@@ -291,3 +291,10 @@ The entire codebase is under [MIT license](LICENSE).
 - 保存定位：架构深读素材；上游已定格，按「已定格上游」口径研究
 - 保存价值：超参搜索与模型压缩的工程化样本：调参器抽象与剪枝算法库
 - 利用方案：深读（调参器抽象设计）；归外可服务化（调参 MCP 候选）
+
+
+## Preservation note
+
+This repository is a preservation fork of microsoft/nni. The upstream project has been
+archived and is no longer actively maintained; this fork keeps the code publicly
+accessible for study and reference. The original license terms apply.
